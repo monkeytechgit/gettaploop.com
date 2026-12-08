@@ -2594,6 +2594,7 @@ textarea {
 .blog-card h2 { margin: 0; font-size: 22px; line-height: 1.25; color: #111; }
 .blog-card p { margin: 0; color: var(--muted); }
 .blog-card__more { margin-top: auto; font-weight: 600; color: var(--orange-dark); }
+.blog-feature-image { display: block; width: min(100%, 640px); height: auto; margin: 24px 0 0; border-radius: var(--radius); }
 .blog-article h2 { margin: 36px 0 10px; }
 .blog-article h3 { margin: 20px 0 6px; }
 .blog-article p { font-size: 18px; line-height: 1.7; }
